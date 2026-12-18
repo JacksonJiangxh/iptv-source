@@ -1,24 +1,24 @@
 # IPTV 播放列表
 
-> 最后更新：2026-12-17 11:58:39 (北京时间)
+> 最后更新：2026-12-18 11:17:28 (北京时间)
 
 ## 📊 统计概览
 
 | 项目 | 数量 |
 |------|------|
-| 总频道数 | **9779** |
+| 总频道数 | **9788** |
 | 已知别名 | 1863 |
-| 分类数量 | 454 |
-| GitHub 来源 | 148091 |
-| 失败源数 | 576994 |
+| 分类数量 | 455 |
+| GitHub 来源 | 148657 |
+| 失败源数 | 577240 |
 
 ## 📺 频道分类 TOP 15
 
-1. **未分类** - 1107 个频道
-2. **卫视频道** - 1047 个频道
+1. **未分类** - 1090 个频道
+2. **卫视频道** - 1063 个频道
 3. **HHH_798798** - 530 个频道
 4. **🎎｜VIP直播资源3_0721** - 478 个频道
-5. **央视频道** - 432 个频道
+5. **央视频道** - 428 个频道
 6. **麻豆传媒** - 235 个频道
 7. **🎎｜VIP直播测试_0721** - 234 个频道
 8. **传媒壹一_00** - 198 个频道
@@ -60,23 +60,23 @@
 13. `Adventure`
 14. `Aleatórios`
 15. `BS2 (primehome)`
-16. `Bangla`
-17. `CCTV`
-18. `CCTV 4K`
-19. `CS3 (primehome)`
-20. `Culture`
-21. `Cyprus`
-22. `DTV3 (primehome)`
-23. `Desporto`
-24. `Drama`
-25. `EngNEWS`
-26. `Entertainment`
-27. `Entretenimento`
-28. `Football`
-29. `GOA Radio`
-30. `Gaming`
+16. `CCTV`
+17. `CCTV 4K`
+18. `CS3 (primehome)`
+19. `Culture`
+20. `Cyprus`
+21. `DTV3 (primehome)`
+22. `Desporto`
+23. `Drama`
+24. `EngNEWS`
+25. `Entertainment`
+26. `Entretenimento`
+27. `Football`
+28. `GOA Radio`
+29. `Gaming`
+30. `General`
 
-> 共 391 个未知分类，完整列表见 [new-aliasdemo.txt](new-aliasdemo.txt)
+> 共 393 个未知分类，完整列表见 [new-aliasdemo.txt](new-aliasdemo.txt)
 
 ## 📝 待添加到 alias.txt 的别名建议
 
@@ -86,21 +86,21 @@
 - **CHC家庭影院** (出现 9 次): CHC家庭影院
 - **CHC动作电影** (出现 8 次): CHC动作电影
 - 无主名 (出现 6 次): ,4K60PHLG-HEVC-EAC3测试,4K60PSDR-H264-AAC测试
-- **龙华电影** (出现 6 次): 龙华电影
-- **CETV1** (出现 6 次): CETV1
 - **Blonde** (出现 6 次): Blonde
 - **TVB星河** (出现 6 次): TVB星河,TVB星河频道
+- **龙华电影** (出现 6 次): 龙华电影
+- **CETV1** (出现 6 次): CETV1
 - **靖天映画** (出现 6 次): 靖天映画
-- **14** (出现 6 次): 14
 - **15** (出现 6 次): 15
-- **Gangbang** (出现 5 次): Gangbang
+- **14** (出现 6 次): 14
 - **新视觉** (出现 5 次): 新视觉,新视觉HD
-- **世界地理** (出现 5 次): 世界地理
 - **重温经典** (出现 5 次): 重温经典
+- **Gangbang** (出现 5 次): Gangbang
+- **世界地理** (出现 5 次): 世界地理
 - **Global News** (出现 5 次): Global News
 - **18** (出现 5 次): 18
-- **13** (出现 4 次): 13
-- **Gay** (出现 4 次): Gay
 - **乐游** (出现 4 次): 乐游
+- **13** (出现 4 次): 13
+- **69** (出现 4 次): 69
 
-> 共 76 条建议，完整列表见 [new-aliasdemo.txt](new-aliasdemo.txt)
+> 共 77 条建议，完整列表见 [new-aliasdemo.txt](new-aliasdemo.txt)
